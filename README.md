@@ -3,19 +3,9 @@
 Cultivō is a C++ command-line interface (CLI) application designed for intelligent plant care management.
 
 ## 📊 Database Schema (ERD)
-![Cultivō Entity Relationship Diagram]()
+<img width="1322" height="857" alt="ERD" src="https://github.com/user-attachments/assets/05db41e3-4fad-4201-aafa-0587b6bc8d54" />
 
-## 🚀 Setup & Installation
-
-1. **Initialize the MySQL Database:**
-   Use the SQL commands in [schema.sql](file:///c:/Users/Menna%20Ameer/Desktop/cultivo/schema.sql) to set up your database tables:
-   ```sql
-   -- Run in MySQL:
-   SOURCE schema.sql;
-   ```
-   *Note: Ensure the credentials in [main.cpp](file:///c:/Users/Menna%20Ameer/Desktop/cultivo/main.cpp) match your local MySQL configuration.*
-
-## How to Run Cultivo?
+## 🚀 How to Run Cultivo?
 First of all, you should be on the root of the project (Open Cultivo on any IDE) and run the following in the Terminal.
 
 1. Compile the app and Connect to the Database:
